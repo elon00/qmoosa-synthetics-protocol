@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_synthetics_protocol_reentrancy_blocked
+#print axioms qmoosa_synthetics_protocol_underpaid_rejected
+#print axioms qmoosa_synthetics_protocol_zero_owner_rejected
+#print axioms qmoosa_synthetics_protocol_mint_preserves_cap
+#print axioms qmoosa_synthetics_protocol_mint_conserves_supply_diff
+end LeanVerify
